@@ -29,5 +29,22 @@
   "A7-003": "A7-003_Camera_Mount_Bracket.step",
   "A8-001": "A8-001_Battery_Box_Housing.step",
   "A8-002": "A8-002_Battery_Box_Lid.step",
-  "A8-003": "A8-003_Cell_Mounting_Frame.step"
+  "A8-003": "A8-003_Cell_Mounting_Frame.step",
+  "B1-001": "B1-001_Frameless_Torque_Motor_Large.step",
+  "B1-002": "B1-002_Frameless_Torque_Motor_Medium.step",
+  "B1-003": "B1-003_Harmonic_Drive_Size25.step",
+  "B1-004": "B1-004_Harmonic_Drive_Size17.step",
+  "B1-005": "B1-005_Magnetic_Encoder_Module.step",
+  "B1-006": "B1-006_Motor_Driver_Board_FOC.step",
+  "B2-001": "B2-001_Ball_Screw_Linear_Actuator.step",
+  "B2-002": "B2-002_Hydraulic_Cylinder_Compact.step",
+  "B2-004": "B2-004_Frameless_Motor_Linear_Drive.step",
+  "B3-002": "B3-002_Finger_Linkage_Set.step",
+  "B3-004": "B3-004_Hand_Palm_Frame.step",
+  "B3-005": "B3-005_Tactile_Fingertip_Sensor.step",
+  "B4-002": "B4-002_BMS_Board.step",
+  "B4-003": "B4-003_Power_Distribution_Board.step",
+  "B5-002": "B5-002_Force_Torque_Sensor_Cross_Flexure.step",
+  "B6-002": "B6-002_Carrier_Board_Jetson.step",
+  "B6-003": "B6-003_EtherCAT_CAN_Backbone_Board.step"
 }
